@@ -1,5 +1,5 @@
 import { Base64 } from "js-base64";
-import CryptoHelper from "../util/crypto-helper";
+import { CryptoHelper } from "../util/crypto-helper";
 import { CanvasCredential } from "../data/canvas-credential";
 import { createContext } from "react";
 

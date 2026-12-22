@@ -1,5 +1,5 @@
-// Copied from https://github.com/UCI-IN4MATX-191-Token-ATM/token-atm-spa/blob/main/src/app/utils/paginated-result.ts
-import { IPCCompatibleAxiosResponse } from "../services/axios-service";
+// Copied from https://github.com/UCI-IN4MATX-191-Token-ATM/token-atm-spa/blob/main/src/app/utils/pagination/canvas-rest-paginated-result.ts
+import type { IPCCompatibleAxiosResponse } from "../services/axios-service";
 
 export class PaginatedResult<T> implements AsyncIterable<T> {
   private data: T[];
